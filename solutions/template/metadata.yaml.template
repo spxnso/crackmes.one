@@ -1,0 +1,9 @@
+id: "crackme-id"
+title: "crackme-name"
+author: "crackme-author"
+url: "https://crackmes.one/crackme/crackme-id"
+platform: "crackme-platform"
+arch: "crackme-arch"
+difficulty: crackme-difficulty
+date_solved: "crackme-solved-at"
+sha256: "crackme-sha256"

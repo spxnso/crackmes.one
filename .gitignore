@@ -1,0 +1,8 @@
+# Python
+.venv/
+venv/
+env/
+ENV/
+
+# Binaries
+solutions/*/bin
