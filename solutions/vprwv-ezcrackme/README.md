@@ -1,13 +1,13 @@
 # vprwv’s Random User and Password Protected Console App — Solution
 
-**CrackMe ID:** vprwv-ezcrackme
-**Source:** [https://crackmes.one/crackme/68e54bb82d267f28f69b740f](https://crackmes.one/crackme/68e54bb82d267f28f69b740f)
-**Author:** vprwv
-**Platform:** Windows
-**Arch:** x86_64
-**Difficulty:** 1.0
-**SHA256:** B4D8739F662E8F9FF597F115DDE9BB947E86496AFDBBEE699FE97D612B286B15
-**Date solved:** 2025-10-12
+**CrackMe ID:** vprwv-ezcrackme  
+**Source:** [https://crackmes.one/crackme/68e54bb82d267f28f69b740f](https://crackmes.one/crackme/68e54bb82d267f28f69b740f)  
+**Author:** vprwv  
+**Platform:** Windows  
+**Arch:** x86_64  
+**Difficulty:** 1.0  
+**SHA256:** B4D8739F662E8F9FF597F115DDE9BB947E86496AFDBBEE699FE97D612B286B15  
+**Date solved:** 2025-10-12  
 
 ---
 
