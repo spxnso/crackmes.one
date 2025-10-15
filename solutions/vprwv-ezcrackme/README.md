@@ -1,7 +1,3 @@
-Here’s a cleaner, more natural rewrite of your write-up — keeping all your original structure, tone, and **every image** exactly where it was:
-
----
-
 # vprwv’s Random User and Password Protected Console App — Solution
 
 **CrackMe ID:** vprwv-ezcrackme
